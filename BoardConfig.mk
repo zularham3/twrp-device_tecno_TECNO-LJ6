@@ -22,3 +22,8 @@ TW_DEVICE_VERSION := LJ6_by_rama982
 # Brightness
 override TW_DEFAULT_BRIGHTNESS := 2047
 override TW_MAX_BRIGHTNESS := 5119
+
+# Matikan dekripsi (TEE HiOS 16 tidak cocok)
+TW_INCLUDE_CRYPTO := false
+TW_INCLUDE_CRYPTO_FBE := false
+TW_INCLUDE_FBE_METADATA_DECRYPT := false
